@@ -1,0 +1,21 @@
+{
+  "name": "Angular 20, Node 24.4",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "runArgs": ["--name", "angular-app-devcontainer"],
+  "postCreateCommand": "npm install -g @angular/cli@20.1.3 && npm i",
+  "mounts": [
+    "source=angular-app-node_modules,target=${containerWorkspaceFolder}/node_modules,type=volume"
+  ],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "seatonjiang.gitmoji-vscode",
+        "esbenp.prettier-vscode",
+        "angular.ng-template",
+        "mhutchie.git-graph"
+      ]
+    }
+  }
+}
